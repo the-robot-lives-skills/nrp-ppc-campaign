@@ -85,3 +85,4 @@ skills/ai-agent-platforms/run-plans/nrp-layout-refresh	the-robot-lives-skills/nr
 skills/ai-agent-platforms/run-plans/nrp-marketing-plan	the-robot-lives-skills/nrp-marketing-plan	private	main	a8b9bfdbd9cdc0dceec9738fed0b6a4f1e1fd7f0
 skills/ai-agent-platforms/run-plans/nrp-migrate-k8-config	the-robot-lives-skills/nrp-migrate-k8-config	private	main	c0fc23dadf88460a26e2609fcd84c16ef5c08e73
 skills/ai-agent-platforms/run-plans/nrp-niche-validation	the-robot-lives-skills/nrp-niche-validation	private	main	f3b4f04172f1f667d0f4bde0d0f6e3308e5de3bd
+skills/ai-agent-platforms/run-plans/nrp-perf-audit	the-robot-lives-skills/nrp-perf-audit	private	main	f63f68db981f1dcaa5e04feeb7d9b9508dc12d27
