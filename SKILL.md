@@ -1,7 +1,7 @@
 ---
 name: nrp-ppc-campaign
 description: >
-  Executable run plan (noizu.run-plan/v1) for a budget-capped paid acquisition
+  Executable run plan (nrp.run-plan/v1) for a budget-capped paid acquisition
   campaign: audience/keyword brief with pre-declared kill criteria, three-plus
   UTM-tagged ad variants, mechanically verified conversion tracking (NO-GO to launch
   without it), user-gated platform build and launch, bounded spend monitoring that
@@ -26,7 +26,7 @@ keyword/creative → budget caps → tracking → kill criteria). v0.1.0 is deli
 draft; the first real run IS the pilot, and its retro `plan_feedback` items drive the
 version bumps that prove the plan.
 
-The normative contract is `plan.yaml` (schema `noizu.run-plan/v1`). The runner validates
+The normative contract is `plan.yaml` (schema `nrp.run-plan/v1`). The runner validates
 it, collects inputs, executes steps in order, enforces milestone gates, and supports
 crash-safe resume.
 

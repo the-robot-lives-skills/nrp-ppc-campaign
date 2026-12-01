@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-ppc-campaign
 title: Paid Acquisition Campaign (PPC)
 description: >-
